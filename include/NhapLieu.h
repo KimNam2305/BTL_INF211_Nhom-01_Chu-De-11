@@ -31,29 +31,32 @@ inline string docChuoi(const string& loiNhac)
   }
 }
 //Doc so nguyen ko lay cac ky tu chu cai
-inline int docSo(const string& loiNhac)
+inline int docSo(const string& loiNhac) 
 {
-  while(true)
-  {
-      string s =docChuoi(loiNhac); // da loai rong
-      try{
-        size viTri=0;
-        int so=stoi(s,&viTri);
-        if(vitri != s.size())
-        {
-          cout<<"Loi: chi duoc nhap so nguyen.Nhap lai.\n";
-          continue;
+    while (true) 
+    {
+        string s = docChuoi(loiNhac);   // da loai rong
+        try 
+          {
+            size_t viTri = 0;
+            int so = stoi(s, &viTri);
+            if (viTri != s.size()) 
+            {    // vd "12abc"
+                cout << "Loi: chi duoc nhap so nguyen. Nhap lai.\n";
+                continue;
+            }
+            return so;
+        } catch (...) 
+          {                 // vd "abc" hoac so qua lon
+            cout << "Loi: chi duoc nhap so nguyen. Nhap lai.\n";
         }
-        return so;
-      }catch(...)
-        {
-          cout<<"Loi: Chi duoc nhap so nhuyen.Nhap lai.\n";
-        }
-  }
+    }
 }
 //Doc so trong khonag [x,y]
-inline int docSoTrongKhoang(const string& loiNhac, int tu, int den) {
-    while (true) {
+inline int docSoTrongKhoang(const string& loiNhac, int tu, int den) 
+{
+    while (true) 
+    {
         int so = docSo(loiNhac);
         if (so >= tu && so <= den) return so;
         cout << "Loi: phai nhap so tu " << tu << " den " << den << ". Nhap lai.\n";
