@@ -1,1 +1,39 @@
+# include <iostream>
+using namespace std;
+class PhongLyThuyet:public PhongHoc {
+protected:
+int SoMayChieu;
+int SoBangViet;
+public:
+PhongLyThuyet() {
+SoMayChieu=0;
+SoBangViet=0;
+}
+void nhap() override {
+  PhongHoc::nhap();
+cout<<"Nhap so may chieu"<<endl;
+cin>>SoMayChieu;
+cout<<"Nhap so bang viet"<<endl;
+cin>>SoBangViet;
+cin.ignore();
+}
+void xuat() override {
+  PhongHoc::xuat();
+cout<<"So may chieu la:"<<SoMayChieu<<endl;
+cout<<"So bang viet la:"<<SoBangViet<<endl;
+}
+bool phuHopVoi(const LopHocPhan& Lop) override {
+  if(Lop.getLoaiLop()==1&& Lop.getSiSo()<=SucChuaToiDa) {
+return true;
+  }
+return false;
+}
+int getSoMayChieu() {
+  return SoMayChieu;
+}
+int getSoBangViet() {
+  return SoBangViet;
+}
+};
+
 
