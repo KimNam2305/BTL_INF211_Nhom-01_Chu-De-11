@@ -1,3 +1,5 @@
+# include<iostream>
+using namespace std;
 class PhongMay:public PhongHoc {
 protected:
 int SoMayTinh;
