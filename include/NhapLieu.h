@@ -20,8 +20,8 @@ inline string docChuoi(const string& loiNhac)
       exit(0);
     }
     //bo khoang trang dau/cuoi
-    size_t dau=s.find_first_not_of("\t");
-    size_t cuoi=s.find_last_not_of("\t");
+    size_t dau=s.find_first_not_of(" \t");
+    size_t cuoi=s.find_last_not_of(" \t");
     if(dau==string::npos)
     {
       cout<<"Loi: khong dc de trong. Nhap lai.\n";
