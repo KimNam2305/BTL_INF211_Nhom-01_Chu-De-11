@@ -21,7 +21,7 @@ cout<<"So Bo Dung cu la:"<<SoBoDungCu<<endl;
 cout<<"Loai thi nghiem la:"<<LoaiThiNghiem<<endl;
 }
 bool phuHopVoi(const LopHocPhan& Lop) override {
-  if(lop.getLoaiLop()==3 && lop.getSiSo()<=SucChuaToiDa && lop.getSiSo()<=SoBoDungCu) {
+  if(Lop.getLoaiLop()==2 && Lop.getSiSo()<=SucChuaToiDa && Lop.getSiSo()<=SoBoDungCu) {
 return true;
   }
 return false;
