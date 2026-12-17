@@ -1,7 +1,7 @@
 class TietHoc {
 private:
 int Ngay;
-int TietBatDau
+int TietBatDau;
 int SoTiet;
 public:
 TietHoc() {
@@ -17,9 +17,9 @@ SoTiet=st;
 void nhap() {
 cout<<"Nhap ngay hoc:"<<endl;
 cin>>Ngay;
-coutt<<"Nhap tiet bat dau"<<endl;
+cout<<"Nhap tiet bat dau"<<endl;
 cin>>TietBatDau;
-cout<<""Nhap so tiet"<<endl;
+cout<<"Nhap so tiet"<<endl;
 cin>>SoTiet;
 }
 void xuat() {
@@ -27,7 +27,7 @@ cout<<"Ngay hoc: "<<Ngay<<endl;
 cout<<"Tiet Bat Dau: "<<TietBatDau<<endl;
 cout<<"So Tiet la:"<<SoTiet<<endl;
 }
-bool operator==(TietHoc t) {
+bool const operator==(TietHoc t) {
 if(Ngay!=t.Ngay) {
 return false;
 }
@@ -36,7 +36,7 @@ return true;
 }
 return false;
 }
-bool operator<(TietHoc t) {
+bool const operator<(TietHoc t) {
 if(Ngay<t.Ngay) {
 return true;
 }
