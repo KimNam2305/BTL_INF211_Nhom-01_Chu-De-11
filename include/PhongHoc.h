@@ -1,4 +1,7 @@
 # include<iostream>
+# include<string>
+# include "LopHocPhan.h"
+# include guard;
 using namespace std;
 class Phong Hoc {
 protected:
