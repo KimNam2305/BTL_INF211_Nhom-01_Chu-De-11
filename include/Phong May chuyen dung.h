@@ -1,3 +1,7 @@
+# include<iostream>
+# include<string>
+# include"PhongMay.h"
+using namespace std;
 class PhongMayChuyenDung:public PhongMay {
 protected:
 string PhanMemChuyenDung;
