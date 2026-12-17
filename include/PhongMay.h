@@ -1,4 +1,7 @@
 # include<iostream>
+# include<string>
+# include"PhongHoc.h"
+# include"LopHocPhan.h"
 using namespace std;
 class PhongMay:public PhongHoc {
 protected:
