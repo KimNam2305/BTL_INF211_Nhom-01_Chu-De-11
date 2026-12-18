@@ -1,1 +1,18 @@
-
+# include<iostream>
+# include "QuanLyLich.h"
+using namespace std;
+int main() {
+  QuanLyLich ql;
+  int chon;
+do {
+  cout<<"QUAN LY LICH HOC"<<endl;
+  cout<<"1. Thêm lich hoc"<<endl;
+  cout<<"2. Kiem tra xung dot"<<endl;
+  cout<<"3. Xem toan bo lich hoc"<<endl;
+  cout<<"4. Xem thoi khoa bieu theo phong"<<endl;
+  cout<<"5. Xem thoi khoa bieu theo giang vien"<<endl;
+  cout<<"0. Thoat"<<endl;
+  cout<<"Nhap lua chon";
+  cin>>chon;
+  switch(chon) {
+      case 1:
