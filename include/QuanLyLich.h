@@ -79,6 +79,46 @@ void xuatDanhSachLich() {
   }
 }
 };
+void xemLichTheoPhong() {
+  string maPhong;
+  bool timThay=false;
+  cout<<"Nhap ma phong can xem:";
+  cin>>maPhong;
+for(int i=0;i<n;i++) {
+  if(dsLich[i].Phong->getMaPhong()==maPhong) {
+    cout<<"LichHoc"<<i+1<<endl;
+    dsLich[i].Lop->xuat();
+    dsLich[i].GiangVien->xuat();
+    dsLich[i].Phong->xuat();
+    dsLich[i].Tiet.xuat();
+    timThay=true;
+  }
+}
+if(timThay==false) {
+  cout<<"Khong tim thay lich hoc cua phong nay!"<<endl;
+  }
+}
+void xemLichTheoGiangVien() {
+  string maGV;
+  bool timThay=false;
+  cout<<"Nhap ma giang vien can xem:";
+  cin>> maGV;
+for(int i=0;i<n;i++) {
+  if(dsLich[i].GiangVien->getMaGV()==maGV) {
+    cout<<"LichHoc"<<i+1<<endl;
+    dsLich[i].Lop->xuat();
+    dsLich[i].GiangVien->xuat();
+    dsLich[i].Phong->xuat();
+    dsLich[i].Tiet.xuat();
+    timThay=true;
+  }
+}
+if(timThay==false) {
+  cout<<"Khong tim thay lich hoc cua giang vien nay!"<<endl;
+  }
+}
+
+
 
 
 
