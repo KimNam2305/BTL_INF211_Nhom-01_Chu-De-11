@@ -14,13 +14,19 @@ public:
     HoTen="";
     ChuyenMon="";
   }
+  GiangVien(string ma, string hoTen, string chuyenMon)
+  {
+    maGV=ma;
+    HoTen=hoTen;
+    ChuyenMon=chuyenMon;
+  }
 void nhap() {
   cout<<"Nhap ma giang vien:"<<endl;
-    getline(cin,maGV);
+  getline(cin,maGV);
   cout<<"Nhap ho ten:"<<endl;
-    getline(cin,HoTen);
+  getline(cin,HoTen);
   cout<<"Nhap chuyen mon:"<<endl;
-    getline(cin,ChuyenMon);
+  getline(cin,ChuyenMon);
 }
 void xuat() {
   cout<<"Ma giang vien la:"<<maGV<<endl;
