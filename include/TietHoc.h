@@ -13,7 +13,7 @@ Ngay=2;
 TietBatDau=1;
 SoTiet=1;
 }
-TietHoc(int n;int bd;int st) {
+TietHoc(int n,int bd,int st) {
 Ngay=n;
 TietBatDau=bd;
 SoTiet=st;
