@@ -1,8 +1,28 @@
 # include<iostream>
+# include "LopHocPhan.h"
+# include "GiangVien.h"
+# include "TietHoc.h"
+# include "PhongHoc.h"
+# include "PhongLyThuyet.h"
+# include "PhongMay.h"
+# include "PhongMayChuyenDung.h"
+# include "PhongThiNghiem.h"
 # include "QuanLyLich.h"
 using namespace std;
 int main() {
   QuanLyLich ql;
+  LopHocPhan dsLop[100];
+  GiangVien dsGV[100];
+  PhongLyThuyet dsPhongLT[100];
+  PhongMay dsPhongMay[100];
+  PhongMayChuyenDung dsPhongCD[100];
+  PhongThiNghiem dsPhongTN[100];
+  int demLop=0;
+  int demGV=0;
+  int demLT=0;
+  int demMay=0;
+  int demCD=0;
+  int demTN=0;
   int chon;
 do {
   cout<<"QUAN LY LICH HOC"<<endl;
@@ -15,4 +35,103 @@ do {
   cout<<"Nhap lua chon";
   cin>>chon;
   switch(chon) {
-      case 1:
+      case 1: {
+        int chonPhong;
+        bool themThanhCong=false;
+        if(demLop>=100||demGV>=100) {
+          cout<<"Danh sach lop hoac giang vien da day"!<<endl;
+          break;
+        }
+        cout<<"Nhap Lop Hoc Phan"<<endl;
+        dsLop[demLop].nhap();
+        cout<<"Nhap giang vien"<<endl;
+        dsGiangVien[demGV].nhap();
+        TietHoc tiet;
+        cout<<"Nhap tiet hoc"<<endl;
+        tiet.nhap();
+      cout<<"Chon Loai Phong"<<endl;
+      cout<<"1. Phong ly thuyet"<<endl;
+      cout<<"2. Phong may"<<endl;
+      cout<<"3. Phong may chuyen dung"<<endl;
+      cout<<"4. Phong thi nghiem"<<endl;
+      cout<<"Nhap lua chon:";
+      cin>>chonPhong;
+      bool themThanhCong=false;
+      switch(chonPhong) {
+        case 1:
+          if(demLT>=100) {
+          cout<<"Danh sach phong ly thuyet da day!"<<endl;
+          break;
+          }
+            dsPhongLT[demLT].nhap();
+           themThanhCong=ql.ThemLich(dsLop[demLop],dsGV[demGV],dsPhongLT[demLT],tiet);
+           if(themThanhCong) {
+            demLT++;
+            }
+          break;
+          case 2:
+            if(demMay>=100) {
+              cout<<"Danh sach phong may da day!"<<endl;
+              break;
+              }
+              dsPhongMay[demMay].nhap();
+             themThanhCong=ql.ThemLich(dsLop[demLop],dsGV[demGV],dsPhongMay[demMay],tiet);
+             if(themThanhCong) {
+              demMay++;
+              }
+              break;
+          case 3:
+            if(demCD>=100) {
+              cout<<"Danh sach phong may chuyen dung da day!"<<endl;
+              break;
+              }
+              dsPhongCD[demCD].nhap();
+             themThanhCong=ql.ThemLich(dsLop[demLop],dsGV[demGV],dsPhongCD[demCD],tiet);
+             if(themThanhCong) {
+              demCD++;
+              }
+            break;
+          case 4:
+            if(demTN>=100) {
+              cout<<"Danh sach phong thi nghiem da day!"<<endl;
+              break;
+              }
+              dsPhongTN[demTN].nhap();
+             themThanhCong=ql.ThemLich(dsLop[demLop],dsGV[demGV],dsPhongTN[demTN],tiet);
+             if(themThanhCong) {
+              demTN++;
+              }
+              break;
+              default:
+                cout<<"Loai phong khong hop le!"<<endl;
+              }
+            if(demThanhCong) {
+              demLop++;
+              demGV++;;
+              }
+              break;
+            }
+          case 2:
+            ql.kiemTraXungDot();
+            break;
+          case 3:
+            ql.xuatDanhSachLich();
+            break;
+          case 4:
+            ql.xemLichTheoPhong();
+            break;
+          case 5:
+            ql.xemLichTheoGiangVien();
+            break;
+          case 0:
+            cout<<"Ket thuc chuong trinh!"<<endl;
+            break;
+          default:
+            cout<<"Lua chon khong hop le!"<<endl;
+            }
+          } while(chon!=0)
+          return 0;
+          }
+          
+            
+      
