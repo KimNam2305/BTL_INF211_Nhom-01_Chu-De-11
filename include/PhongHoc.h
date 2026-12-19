@@ -14,7 +14,13 @@ public:
     Tang="";
     TenPhong="";
     SucChuaToiDa=0;
-}
+  }
+  PhongHoc(string tang, string ten, int sucChua)
+  {
+    Tang=tang;
+    TenPhong=ten;
+    SucChuaToiDa=sucChua;
+  }
 virtual void nhap() {
   cout<<"Nhap tang"<<endl;
   getline(cin,Tang);
