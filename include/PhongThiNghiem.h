@@ -1,6 +1,8 @@
+#ifndef PHONGTHINGHIEM_H
+#define PHONGTHINGHIEM_H
 # include<iostream>
 # include<string>
-# include"PhọngHoc.h"
+# include"PhongHoc.h"
 # include"LopHocPhan.h"
 using namespace std;
 class PhongThiNghiem:public PhongHoc {
@@ -38,4 +40,4 @@ string getLoaiThiNghiem() {
   return LoaiThiNghiem;
 }
 };
-
+#endif
