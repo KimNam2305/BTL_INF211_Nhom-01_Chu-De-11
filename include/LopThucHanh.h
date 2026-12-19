@@ -7,6 +7,8 @@
 class LopThucHanh : public LopHocPhan {
 private:
     bool chuyenDung;
+protected:
+    string kiemTraLoaiPhong(PhongHoc& p) const override;
 public:
     LopThucHanh() : LopHocPhan(), chuyenDung(false) {}
     LopThucHanh(string ma, string ten, int ss, TietHoc t, GiangVien* gv, bool cd)
