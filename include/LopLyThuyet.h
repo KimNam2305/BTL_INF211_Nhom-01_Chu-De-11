@@ -6,7 +6,10 @@
 // Lop ly thuyet: loai lop = 1
 class LopLyThuyet : public LopHocPhan {
 public:
-    LopLyThuyet() : LopHocPhan() {}
+    LopLyThuyet() : LopHocPhan() {
+        protected:
+        string kiemTraLoaiPhong(PhongHoc& p) const override;
+    }
     LopLyThuyet(string ma, string ten, int ss, TietHoc t, GiangVien* gv)
         : LopHocPhan(ma, ten, ss, t, gv) {}
 
