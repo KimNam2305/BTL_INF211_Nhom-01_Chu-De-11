@@ -1,3 +1,5 @@
+#ifndef PHONGLYTHUYET_H
+#define PHONGLYTHUYET_H
 # include <iostream>
 # include <string>
 # include "PhongHoc.h"
@@ -11,6 +13,11 @@ public:
 PhongLyThuyet() {
 SoMayChieu=0;
 SoBangViet=0;
+}
+PhongLyThuyet(string tang, string ten, int sucChua, int mayChieu, int bangViet) : PhongHoc(tang, ten, sucChua)
+{
+SoMayChieu=mayChieu;
+SoBangViet=bangViet;
 }
 void nhap() override {
   PhongHoc::nhap();
@@ -38,5 +45,5 @@ int getSoBangViet() {
   return SoBangViet;
 }
 };
-
+#endif
 
