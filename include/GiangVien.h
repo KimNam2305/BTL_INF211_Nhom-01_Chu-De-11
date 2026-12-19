@@ -1,3 +1,5 @@
+#ifndef GIANGVIEN_H
+#define GIANGVIEN_H
 # include<iostream>
 # include<string>
 using namespace std;
@@ -31,5 +33,5 @@ string getMaGV() {
 string getHoTen() {
   return HoTen;
 }
-}
-
+};
+#endif
