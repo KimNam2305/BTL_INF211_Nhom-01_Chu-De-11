@@ -1,45 +1,46 @@
+#ifndef PHONGHOC_H
+#define PHONGHOC_H
 # include<iostream>
 # include<string>
 # include "LopHocPhan.h"
-# include guard;
 using namespace std;
-class Phong Hoc {
+class PhongHoc {
 protected:
-string Tang;
-string TenPhong;
-int SucChuaToiDa;
+  string Tang;
+  string TenPhong;
+  int SucChuaToiDa;
 public:
-PhongHoc() {
-Tang="";
-TenPhong="";
-SucChuaToiDa=0;
+  PhongHoc() {
+    Tang="";
+    TenPhong="";
+    SucChuaToiDa=0;
 }
 virtual void nhap() {
-cout<<"Nhap tang"<<endl;
-getline(cin,Tang);
-cout<<"Nhap ten phong"<<endl;
-getline(cin,TenPhong);
-cout<<"Nhap Suc Chua Toi Da"<<endl;
-cin>>SucChuaToiDa;
-cin.ignore();
+  cout<<"Nhap tang"<<endl;
+  getline(cin,Tang);
+    cout<<"Nhap ten phong"<<endl;
+  getline(cin,TenPhong);
+    cout<<"Nhap Suc Chua Toi Da"<<endl;
+    cin>>SucChuaToiDa;
+    cin.ignore();
 }
 virtual void xuat() {
-cout<<"Tang la: "<<Tang<<endl;
-cout<<"Ten phong la: "<<TenPhong<<endl;
-cout<<"Suc Chua Toi Da la: "<<SucChuaToiDa<<endl;
+  cout<<"Tang la: "<<Tang<<endl;
+  cout<<"Ten phong la: "<<TenPhong<<endl;
+  cout<<"Suc Chua Toi Da la: "<<SucChuaToiDa<<endl;
 }
 string getTang() {
-return Tang;
+  return Tang;
 }
 string getTenPhong() {
-return TenPhong;
+  return TenPhong;
 }
 int getSucChuaToiDa() {
-return SucChuaToiDa;
+  return SucChuaToiDa;
 }
 virtual bool phuHopVoi(const LopHocPhan& lop)=0;
 virtual ~PhongHoc () {
 }
 };
-
+#endif
 
