@@ -1,3 +1,5 @@
+#ifndef PHONGMAY_H
+#define PHONGMAY_H
 # include<iostream>
 # include<string>
 # include"PhongHoc.h"
@@ -21,7 +23,7 @@ PhongHoc::xuat();
 cout<<"So may tinh cua phong la:"<<SoMayTinh<<endl;
 }
 bool phuHopVoi(const LopHocPhan& Lop) override {
-if(Lop.getLoaiLop()==2 && Lop.getSiSo<=SucChuaToiDa && Lop.getSiSo<=SoMayTinh) {
+if(Lop.getLoaiLop()==2 && Lop.getSiSo()<=SucChuaToiDa && Lop.getSiSo()<=SoMayTinh) {
 return true;
 }
 return false;
@@ -30,3 +32,4 @@ int getSoMayTinh() {
 return SoMayTinh;
 }
 };
+#endif
