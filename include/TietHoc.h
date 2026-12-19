@@ -31,7 +31,7 @@ cout<<"Ngay hoc: "<<Ngay<<endl;
 cout<<"Tiet Bat Dau: "<<TietBatDau<<endl;
 cout<<"So Tiet la:"<<SoTiet<<endl;
 }
-bool const operator<(TietHoc t) {
+bool operator==(TietHoc t) const {
 if(Ngay!=t.Ngay) {
 return false;
 }
@@ -40,7 +40,7 @@ return true;
 }
 return false;
 }
-bool const operator<(TietHoc t) {
+bool operator<(TietHoc t) const {
 if(Ngay<t.Ngay) {
 return true;
 }
