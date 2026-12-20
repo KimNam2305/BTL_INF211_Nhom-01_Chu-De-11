@@ -15,8 +15,10 @@
 #include "QuanLyLich.h"
 using namespace std;
 
+// Gioi han theo de: lop ly thuyet toi da 300 sinh vien, lop thuc hanh toi da 50
+const int TOI_DA_LY_THUYET = 300;
+const int TOI_DA_THUC_HANH = 50;
 // ---------- Ham tro giup: hien thi danh sach danh so va chon bang so ----------
-
 string loaiPhong(PhongHoc* p)
 {
     if (dynamic_cast<PhongMayChuyenDung*>(p) != nullptr)
