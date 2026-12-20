@@ -14,8 +14,6 @@
 #include "XepLich.h"
 #include "QuanLyLich.h"
 using namespace std;
-
-// Gioi han theo de: lop ly thuyet toi da 300 sinh vien, lop thuc hanh toi da 50
 const int TOI_DA_LY_THUYET = 300;
 const int TOI_DA_THUC_HANH = 50;
 // ---------- Ham tro giup: hien thi danh sach danh so va chon bang so ----------
@@ -100,18 +98,18 @@ void themPhong(QuanLyLich& ql)
     PhongHoc* p = nullptr;
     if (loai == 1)
     {
-        int mayChieu = docSoTrongKhoang("Nhap so may chieu (0-20): ", 0, 20);
-        int bangViet = docSoTrongKhoang("Nhap so bang viet (0-20): ", 0, 20);
+        int mayChieu = 1;  
+        int bangViet = 1;
         p = new PhongLyThuyet(tang, ten, sucChua, mayChieu, bangViet);
     }
     else if (loai == 2)
     {
-        int soMay = docSoTrongKhoang("Nhap so may tinh (1-" + to_string(TOI_DA_THUC_HANH) + "): ", 1, TOI_DA_THUC_HANH)
+        int soMay = 30;
         p = new PhongMay(tang, ten, sucChua, soMay);
     }
     else if (loai == 3)
     {
-        int soMay = docSoTrongKhoang("Nhap so may tinh (1-" + to_string(TOI_DA_THUC_HANH) + "): ", 1, TOI_DA_THUC_HANH)
+        int soMay = 30;
         string phanMem = docChuoi("Nhap phan mem chuyen dung: ");
         p = new PhongMayChuyenDung(tang, ten, sucChua, soMay, phanMem);
     }
