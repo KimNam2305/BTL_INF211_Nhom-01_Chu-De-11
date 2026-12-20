@@ -115,7 +115,7 @@ void themPhong(QuanLyLich& ql)
     }
     else
     {
-        int soBo = docSoTrongKhoang("Nhap so bo dung cu (1-" + to_string(TOI_DA_THUC_HANH) + "): ", 1, TOI_DA_THUC_HANH)
+        int soBo = 50;
         string loaiTN = docChuoi("Nhap loai thi nghiem: ");
         p = new PhongThiNghiem(tang, ten, sucChua, soBo, loaiTN);
     }
