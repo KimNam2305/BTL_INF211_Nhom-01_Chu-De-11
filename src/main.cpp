@@ -95,7 +95,8 @@ void themPhong(QuanLyLich& ql)
         return;
     }
     string tang = docChuoi("Nhap tang: ");
-    int sucChua = docSoTrongKhoang("Nhap suc chua (1-500): ", 1, 500);
+    int toiDa = (loai == 1) ? TOI_DA_LY_THUYET : TOI_DA_THUC_HANH;
+    int sucChua = docSoTrongKhoang("Nhap suc chua (1-" + to_string(toiDa) + "): ", 1, toiDa);
     PhongHoc* p = nullptr;
     if (loai == 1)
     {
@@ -105,18 +106,18 @@ void themPhong(QuanLyLich& ql)
     }
     else if (loai == 2)
     {
-        int soMay = docSoTrongKhoang("Nhap so may tinh (1-500): ", 1, 500);
+        int soMay = docSoTrongKhoang("Nhap so may tinh (1-" + to_string(TOI_DA_THUC_HANH) + "): ", 1, TOI_DA_THUC_HANH)
         p = new PhongMay(tang, ten, sucChua, soMay);
     }
     else if (loai == 3)
     {
-        int soMay = docSoTrongKhoang("Nhap so may tinh (1-500): ", 1, 500);
+        int soMay = docSoTrongKhoang("Nhap so may tinh (1-" + to_string(TOI_DA_THUC_HANH) + "): ", 1, TOI_DA_THUC_HANH)
         string phanMem = docChuoi("Nhap phan mem chuyen dung: ");
         p = new PhongMayChuyenDung(tang, ten, sucChua, soMay, phanMem);
     }
     else
     {
-        int soBo = docSoTrongKhoang("Nhap so bo dung cu (1-500): ", 1, 500);
+        int soBo = docSoTrongKhoang("Nhap so bo dung cu (1-" + to_string(TOI_DA_THUC_HANH) + "): ", 1, TOI_DA_THUC_HANH)
         string loaiTN = docChuoi("Nhap loai thi nghiem: ");
         p = new PhongThiNghiem(tang, ten, sucChua, soBo, loaiTN);
     }
@@ -156,7 +157,8 @@ void themLop(QuanLyLich& ql)
         return;
     }
     string ten = docChuoi("Nhap ten lop: ");
-    int siSo = docSoTrongKhoang("Nhap si so (1-500): ", 1, 500);
+    int toiDa = (loai == 1) ? TOI_DA_LY_THUYET : TOI_DA_THUC_HANH;
+    int siSo = docSoTrongKhoang("Nhap si so (1-" + to_string(toiDa) + "): ", 1, toiDa);
     int ngay = docSoTrongKhoang("Nhap thu hoc (2-7): ", 2, 7);
     int tietBD = docSoTrongKhoang("Nhap tiet bat dau (1-12): ", 1, 12);
     int soTiet = docSoTrongKhoang("Nhap so tiet (1-" + to_string(13 - tietBD) + "): ", 1, 13 - tietBD);
