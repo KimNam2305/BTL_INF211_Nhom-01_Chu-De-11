@@ -12,9 +12,9 @@ class PhongHoc;    // khai bao truoc
 // Lop truu tuong: moi lop hoc phan deu co ma, ten, si so, tiet hoc, giang vien
 class LopHocPhan {
 protected:
-    string maLop;
+     string maLop;
     string tenLop;
-    int siSo;
+     int siSo;
     TietHoc tiet;
     GiangVien* giangVien;
     PhongHoc* phong;   // phong da duoc xep, nullptr neu chua xep
