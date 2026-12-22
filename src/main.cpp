@@ -6,7 +6,7 @@
 #include "PhongHoc.h"
 #include "PhongLyThuyet.h"
 #include "PhongMay.h"
-#include "Phong May Chuyen Dung.h"
+#include "PhongMayChuyenDung.h"
 #include "PhongThiNghiem.h"
 #include "LopHocPhan.h"
 #include "LopLyThuyet.h"
