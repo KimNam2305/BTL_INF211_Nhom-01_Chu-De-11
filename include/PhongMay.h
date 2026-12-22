@@ -23,7 +23,7 @@ void nhap() override {
   cin.ignore();
 }
 void xuat() override {
- PhongLyThuyet::nhap();
+PhongLyThuyet::xuat();
   cout<<"So may tinh cua phong la:"<<SoMayTinh<<endl;
 }
 bool phuHopVoi(const LopHocPhan& Lop) override {
