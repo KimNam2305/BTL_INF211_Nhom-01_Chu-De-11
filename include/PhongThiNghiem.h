@@ -38,6 +38,10 @@ bool phuHopVoi(const LopHocPhan& Lop) override {
   }
 return false;
 }
+int sucChua() const override
+{
+  return SucChuaToiDa;
+}
 int getSoBoDungCu() {
   return SoBoDungCu;
 }
