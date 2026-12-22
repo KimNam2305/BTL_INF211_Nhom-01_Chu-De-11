@@ -15,7 +15,7 @@ public:
         : LopHocPhan(ma, ten, ss, t, gv), chuyenDung(cd) {}
 
     int getLoaiLop() const override { return 2; }
-    bool canChuyenDung() const { return chuyenDung; }
+    bool canChuyenDung() const override { return chuyenDung; }
 };
 
 #endif
