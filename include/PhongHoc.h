@@ -41,8 +41,12 @@ string getTang() {
 string getTenPhong() {
   return TenPhong;
 }
-int getSucChuaToiDa() {
+virtual int sucChua() const
+{
   return SucChuaToiDa;
+}
+int getSucChuaToiDa() {
+  return sucChua();
 }
 virtual bool phuHopVoi(const LopHocPhan& lop)=0;
 virtual ~PhongHoc () {
