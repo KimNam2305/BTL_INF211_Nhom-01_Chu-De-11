@@ -262,7 +262,7 @@ void doiChienLuoc(QuanLyLich& ql)
     cout << "Da doi sang: " << ql.tenChienLuoc() << "\n";
 }
 
-// Du lieu mau de demo va kiem thu
+// Du lieu mau de demo va kiem thu (theo chuong trinh dao tao Tin hoc, giang vien Vien CNTT)
 void napDuLieuMau(QuanLyLich& ql)
 {
     cout << "--- NAP DU LIEU MAU ---\n";
@@ -271,24 +271,62 @@ void napDuLieuMau(QuanLyLich& ql)
         cout << "Loi: chi nap duoc khi he thong con trong.\n";
         return;
     }
+    // 6 phong hoc: 3 ly thuyet, 1 phong may, 1 phong may chuyen dung, 1 phong thi nghiem
     ql.themPhong(new PhongLyThuyet("1", "A101", 60, 1, 2));
     ql.themPhong(new PhongLyThuyet("1", "A102", 40, 1, 1));
+    ql.themPhong(new PhongLyThuyet("2", "A201", 120, 2, 3));
     ql.themPhong(new PhongMay("2", "B201", 40, 40));
-    ql.themPhong(new PhongMayChuyenDung("2", "B202", 30, 30, "Matlab"));
-    ql.themPhong(new PhongThiNghiem("3", "C301", 20, 20, "Hoa hoc"));
-    GiangVien* gv1 = new GiangVien("GV01", "Nguyen Van An", "CNTT");
-    GiangVien* gv2 = new GiangVien("GV02", "Tran Thi Binh", "Toan");
-    ql.themGiangVien(gv1);
-    ql.themGiangVien(gv2);
-    ql.themLop(new LopLyThuyet("LT01", "Cau truc du lieu", 45, TietHoc(2, 1, 3), gv1));
-    ql.themLop(new LopLyThuyet("LT02", "Giai tich", 30, TietHoc(2, 2, 2), gv2));
-    ql.themLop(new LopLyThuyet("LT03", "Dai so", 35, TietHoc(2, 1, 2), gv1));
-    ql.themLop(new LopLyThuyet("LT04", "Vat ly dai cuong", 100, TietHoc(4, 1, 2), gv2));
-    ql.themLop(new LopThucHanh("TH01", "Thuc hanh lap trinh", 35, TietHoc(3, 1, 3), gv1, false));
-    ql.themLop(new LopThucHanh("TH02", "Thuc hanh hoa", 18, TietHoc(5, 1, 3), gv2, false));
-    cout << "Da nap 5 phong, 2 giang vien, 6 lop.\n";
+    ql.themPhong(new PhongMayChuyenDung("2", "B202", 30, 30, "Python, Matlab"));
+    ql.themPhong(new PhongThiNghiem("3", "C301", 20, 20, "Dien tu - IoT"));
+    // 14 giang vien (ten Vien CNTT theo nhom mon; GV11-GV14 la ten gia lap cho cac mon dai cuong)
+    GiangVien* gv01 = new GiangVien("GV01", "Thay Vinh", "Lap trinh");
+    GiangVien* gv02 = new GiangVien("GV02", "Co Loan", "Lap trinh");
+    GiangVien* gv03 = new GiangVien("GV03", "Thay Thanh", "May tinh va web");
+    GiangVien* gv04 = new GiangVien("GV04", "Thay Tu", "Mang may tinh");
+    GiangVien* gv05 = new GiangVien("GV05", "Thay An", "He dieu hanh va IoT");
+    GiangVien* gv06 = new GiangVien("GV06", "Co Huong", "Co so du lieu");
+    GiangVien* gv07 = new GiangVien("GV07", "Co Quyen", "Co so du lieu");
+    GiangVien* gv08 = new GiangVien("GV08", "Co Lan Anh", "Co so du lieu");
+    GiangVien* gv09 = new GiangVien("GV09", "Co Thanh", "Su pham");
+    GiangVien* gv10 = new GiangVien("GV10", "Thay Tuoc", "Toan");
+    GiangVien* gv11 = new GiangVien("GV11", "Thay Hung", "Triet hoc");
+    GiangVien* gv12 = new GiangVien("GV12", "Co Lien", "Ly luan chinh tri");
+    GiangVien* gv13 = new GiangVien("GV13", "Co Mai", "Ngoai ngu");
+    GiangVien* gv14 = new GiangVien("GV14", "Thay Dung", "Giao duc the chat");
+    ql.themGiangVien(gv01); ql.themGiangVien(gv02); ql.themGiangVien(gv03);
+    ql.themGiangVien(gv04); ql.themGiangVien(gv05); ql.themGiangVien(gv06);
+    ql.themGiangVien(gv07); ql.themGiangVien(gv08); ql.themGiangVien(gv09);
+    ql.themGiangVien(gv10); ql.themGiangVien(gv11); ql.themGiangVien(gv12);
+    ql.themGiangVien(gv13); ql.themGiangVien(gv14);
+    // 17 lop ly thuyet: TietHoc(thu, tiet bat dau, so tiet)
+    ql.themLop(new LopLyThuyet("LT01", "Triet hoc Mac-Lenin", 100, TietHoc(2, 1, 3), gv11));
+    ql.themLop(new LopLyThuyet("LT02", "Phap luat dai cuong", 55, TietHoc(2, 4, 2), gv12));
+    ql.themLop(new LopLyThuyet("LT03", "Tap hop va Logic", 45, TietHoc(3, 1, 2), gv10));
+    ql.themLop(new LopLyThuyet("LT04", "Xac suat va thong ke", 38, TietHoc(3, 2, 3), gv10));
+    ql.themLop(new LopLyThuyet("LT05", "Kinh te chinh tri Mac-Lenin", 55, TietHoc(3, 3, 2), gv12));
+    ql.themLop(new LopLyThuyet("LT06", "Dai so tuyen tinh", 40, TietHoc(4, 1, 2), gv10));
+    ql.themLop(new LopLyThuyet("LT07", "Toan roi rac", 50, TietHoc(4, 3, 3), gv10));
+    ql.themLop(new LopLyThuyet("LT08", "Ngoai ngu 1", 50, TietHoc(2, 2, 2), gv13));
+    ql.themLop(new LopLyThuyet("LT09", "Co so du lieu", 45, TietHoc(5, 1, 3), gv06));
+    ql.themLop(new LopLyThuyet("LT10", "He quan tri co so du lieu", 42, TietHoc(5, 4, 3), gv07));
+    ql.themLop(new LopLyThuyet("LT11", "Mang may tinh", 40, TietHoc(3, 7, 3), gv04));
+    ql.themLop(new LopLyThuyet("LT12", "Nguyen ly he dieu hanh", 40, TietHoc(4, 7, 2), gv05));
+    ql.themLop(new LopLyThuyet("LT13", "Lap trinh huong doi tuong", 45, TietHoc(6, 1, 3), gv01));
+    ql.themLop(new LopLyThuyet("LT14", "Cau truc du lieu va giai thuat", 45, TietHoc(6, 4, 3), gv02));
+    ql.themLop(new LopLyThuyet("LT15", "Tam ly hoc 1", 50, TietHoc(5, 7, 2), gv09));
+    ql.themLop(new LopLyThuyet("LT16", "Giao duc hoc 1", 50, TietHoc(6, 7, 2), gv09));
+    ql.themLop(new LopLyThuyet("LT17", "Tri tue nhan tao", 55, TietHoc(2, 7, 3), gv01));
+    // 8 lop thuc hanh (tham so cuoi: true neu can phong may chuyen dung)
+    ql.themLop(new LopThucHanh("TH01", "Thuc hanh Lap trinh co so", 35, TietHoc(2, 1, 3), gv01, false));
+    ql.themLop(new LopThucHanh("TH02", "Thuc hanh Lap trinh nang cao", 30, TietHoc(3, 1, 3), gv02, false));
+    ql.themLop(new LopThucHanh("TH03", "Thuc hanh Lap trinh Python", 28, TietHoc(4, 1, 3), gv02, true));
+    ql.themLop(new LopThucHanh("TH04", "Thuc hanh Lap trinh web", 36, TietHoc(5, 7, 3), gv03, false));
+    ql.themLop(new LopThucHanh("TH05", "Thuc hanh Co so du lieu", 40, TietHoc(4, 4, 3), gv08, false));
+    ql.themLop(new LopThucHanh("TH06", "Thuc hanh Mang may tinh", 34, TietHoc(6, 7, 3), gv04, false));
+    ql.themLop(new LopThucHanh("TH07", "Thuc hanh IoT va ung dung", 18, TietHoc(2, 4, 3), gv05, false));
+    ql.themLop(new LopThucHanh("TH08", "Thuc hanh Kien truc may tinh", 36, TietHoc(5, 4, 3), gv03, false));
+    cout << "Da nap 6 phong, 14 giang vien, 25 lop.\n";
 }
-
 void hienMenu(QuanLyLich& ql)
 {
     cout << "\n===== QUAN LY THOI KHOA BIEU =====\n";
