@@ -38,6 +38,10 @@ return true;
   }
 return false;
 }
+int sucChua() const override
+{
+  return SucChuaToiDa;
+}
 int getSoMayChieu() {
   return SoMayChieu;
 }
