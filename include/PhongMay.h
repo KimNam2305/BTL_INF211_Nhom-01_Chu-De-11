@@ -2,28 +2,28 @@
 #define PHONGMAY_H
 # include<iostream>
 # include<string>
-# include"PhongHoc.h"
+# include"PhongLyThuyet.h"
 # include"LopHocPhan.h"
 using namespace std;
-class PhongMay:public PhongHoc {
+class PhongMay:public PhongLyThuyet {
 protected:
   int SoMayTinh;
 public:
 PhongMay() {
   SoMayTinh=0;
   }
-PhongMay(string tang, string ten, int sucChua, int soMay) : PhongHoc(tang, ten, sucChua)
+PhongMay(string tang, string ten, int sucChua, int soMay) : PhongLyThuyet(tang, ten, sucChua, 1, 1)
   {
     SoMayTinh=soMay;
   }
 void nhap() override {
-  PhongHoc::nhap();
+  PhongLyThuyet::nhap();
   cout<<"Nhap so may tinh"<<endl;
   cin>>SoMayTinh;
   cin.ignore();
 }
 void xuat() override {
-  PhongHoc::xuat();
+ PhongLyThuyet::nhap();
   cout<<"So may tinh cua phong la:"<<SoMayTinh<<endl;
 }
 bool phuHopVoi(const LopHocPhan& Lop) override {
