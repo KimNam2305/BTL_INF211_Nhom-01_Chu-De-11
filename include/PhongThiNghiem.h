@@ -33,7 +33,7 @@ void xuat() override {
   cout<<"Loai thi nghiem la:"<<LoaiThiNghiem<<endl;
 }
 bool phuHopVoi(const LopHocPhan& Lop) override {
-  if(Lop.getLoaiLop()==2 && Lop.getSiSo()<=SucChuaToiDa && Lop.getSiSo()<=SoBoDungCu) {
+  if(Lop.getLoaiLop()==2 && !Lop.canChuyenDung() && Lop.getSiSo()<=SucChuaToiDa && Lop.getSiSo()<=SoBoDungCu) {
     return true;
   }
 return false;
