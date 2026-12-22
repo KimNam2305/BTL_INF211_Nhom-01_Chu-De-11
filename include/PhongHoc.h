@@ -41,10 +41,7 @@ string getTang() {
 string getTenPhong() {
   return TenPhong;
 }
-virtual int sucChua() const
-{
-  return SucChuaToiDa;
-}
+virtual int sucChua() const = 0;
 int getSucChuaToiDa() {
   return sucChua();
 }
