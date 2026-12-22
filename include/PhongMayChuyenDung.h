@@ -24,6 +24,10 @@ void xuat() override {
   PhongMay::xuat();
   cout<<"phan mem chuyen dung la:"<<PhanMemChuyenDung<<endl;
 }
+bool phuHopVoi(const LopHocPhan& Lop) override
+{
+  return Lop.getLoaiLop()==2 && Lop.getSiSo()<=SucChuaToiDa && Lop.getSiSo()<=SoMayTinh;
+}
 string getPhanMemChuyenDung() {
   return PhanMemChuyenDung;
 }
